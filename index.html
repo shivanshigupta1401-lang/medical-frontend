@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Medical App</title>
+</head>
+<body>
+  <h1>Medical Website</h1>
+  <p id="msg">Loading...</p>
+
+  <script>
+    fetch("https://medical-backend-6kkw.onrender.com")
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("msg").innerText = data.message;
+      });
+  </script>
+</body>
+</html>
